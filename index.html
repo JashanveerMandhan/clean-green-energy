@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Academic portfolio for Clean and Green Energy course — Rooftop Solar PV, Solar Water Heating, and Microgrid systems." />
+  <title>Clean & Green Energy Portfolio — Jashanveer Mandhan</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    :root {
+      --primary: #007a3d;
+      --primary-dark: #00562b;
+      --light-bg: #f9fdf9;
+      --card-bg: #ffffff;
+      --text: #333333;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--light-bg);
+      padding: 1rem;
+    }
+    header {
+      text-align: center;
+      margin: 1.5rem 0;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid var(--primary);
+    }
+    header h1 {
+      color: var(--primary);
+      font-size: 1.8rem;
+    }
+    .layout {
+      display: flex;
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+    nav {
+      flex: 0 0 200px;
+      background: var(--primary);
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 2px 10px rgba(0,122,61,0.15);
+    }
+    nav ul {
+      list-style: none;
+    }
+    nav a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 0.75rem;
+      margin: 0.4rem 0;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+    nav a:hover,
+    nav a:focus {
+      background: var(--primary-dark);
+      outline: 2px solid white;
+    }
+    main {
+      flex: 1;
+      min-width: 300px;
+    }
+    .activity-section {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    .diagram {
+      width: 100%;
+      height: auto;
+      margin: 1rem 0;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      display: block;
+    }
+    h2 {
+      color: var(--primary);
+      margin: 0.8rem 0 1rem;
+      font-size: 1.4rem;
+    }
+    h3 {
+      color: var(--primary-dark);
+      margin: 1.2rem 0 0.6rem;
+      font-size: 1.1rem;
+    }
+    ul {
+      padding-left: 1.5rem;
+      margin: 0.5rem 0 1rem;
+    }
+    p { margin: 0.8rem 0; }
+    .print-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      margin-top: 1rem;
+    }
+    .print-btn:hover { background: var(--primary-dark); }
+    footer {
+      text-align: center;
+      padding: 1.5rem 0;
+      color: #555;
+      max-width: 1200px;
+      margin: 2rem auto 0;
+      border-top: 1px solid #eee;
+    }
+    @media (max-width: 768px) {
+      .layout {
+        flex-direction: column;
+      }
+      nav { flex: none; }
+    }
+    @media print {
+      body { background: white; color: black; }
+      nav, footer, .print-btn { display: none; }
+      .activity-section {
+        box-shadow: none;
+        border: 1px solid #ccc;
+      }
+      .layout { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Clean & Green Energy Systems</h1>
+    <p><em>FT-IV Academic Portfolio — Click an activity below to view</em></p>
+  </header>
+
+  <div class="layout">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#activity1">Activity 1</a></li>
+        <li><a href="#activity2">Activity 2</a></li>
+        <li><a href="#activity3">Activity 3</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Activity 1 -->
+      <section id="activity1" class="activity-section">
+        <h2>Activity 1 — Rooftop Solar PV (Residential, 5 kW)</h2>
+        <p><strong>Word count: 168</strong></p>
+        <img src="assets/activity1-solar-pv.png" alt="Rooftop Solar PV System Diagram" class="diagram">
+        <p>The system harnesses solar irradiance (average 4.5 kWh/m²/day) using a 5 kW rooftop photovoltaic array. Direct current from the panels is optimized by an MPPT charge controller and stored in a 12 kWh lithium-ion battery bank. A hybrid inverter converts stored or generated DC power into AC for household use while enabling bidirectional grid interaction via net metering. This setup supports critical loads during outages and reduces reliance on the utility grid. Designed for urban homes with moderate daytime electricity demand and available roof area, the system yields approximately 6,500 kWh annually—covering nearly half of a typical Indian household’s yearly consumption.</p>
+        <h3>Component List</h3>
+        <ul>
+          <li>PV Array: 5 kW (monocrystalline, 20 × 250 W panels)</li>
+          <li>Battery: 12 kWh Li-ion (depth of discharge: 80%)</li>
+          <li>Inverter: 5 kW continuous, 7 kW surge (hybrid type)</li>
+          <li>MPPT Charge Controller: 60 A capacity</li>
+          <li>Net Meter: Bidirectional digital meter</li>
+        </ul>
+        <h3>Design Assumptions</h3>
+        <ul>
+          <li>Solar insolation: 4.5 kWh/m²/day</li>
+          <li>Daily household load: 12 kWh</li>
+          <li>Roof area available: ~35 m²</li>
+          <li>System efficiency (including losses): 85%</li>
+        </ul>
+        <h3>Environmental & Social Benefits</h3>
+        <p>This system reduces carbon emissions by displacing fossil-fuel-based grid electricity. It enhances energy security for homeowners and lowers long-term electricity bills, especially in regions with high tariffs or unreliable supply.</p>
+        <p><em>Originality Statement: This diagram and explanation were created independently by Jashanveer Mandhan for academic submission in course 21EEO307T (Clean and Green Energy). No copyrighted material was used.</em></p>
+        <button class="print-btn" onclick="window.print()">📄 Print This Page</button>
+      </section>
+
+      <!-- Activity 2 -->
+      <section id="activity2" class="activity-section">
+        <h2>Activity 2 — Solar Water Heating System (University Hostel, 2000 L/day)</h2>
+        <p><strong>Word count: 172</strong></p>
+        <img src="assets/activity2-solarwater.png" alt="Solar Water Heating System Diagram" class="diagram">
+        <p>This solar thermal system meets a daily hot water demand of 2,000 liters for a university hostel. Flat-plate solar collectors absorb solar radiation and transfer heat via a glycol-water mixture to a 2,500-liter insulated storage tank through a heat exchanger. A differential temperature controller activates the circulation pump when the collector is warmer than the tank. An electric backup heater ensures supply during cloudy days. The system is mounted on the hostel roof and delivers water at 60°C to dormitory bathrooms. With an estimated collector area of 30 m², it saves approximately 4,380 kWh/year compared to electric water heating—equivalent to avoiding ~3.5 tons of CO₂ emissions annually.</p>
+        <h3>Component List</h3>
+        <ul>
+          <li>Solar Collectors: 30 m² flat-plate type</li>
+          <li>Storage Tank: 2,500 L (double-walled, insulated)</li>
+          <li>Circulation Pump: 120 W, 1.5 m head, 10 L/min flow</li>
+          <li>Controller: Differential temperature type with sensor pair</li>
+          <li>Backup Heater: 12 kW electric element</li>
+        </ul>
+        <h3>Design Assumptions</h3>
+        <ul>
+          <li>Hot water requirement: 2,000 L/day at 60°C</li>
+          <li>Ambient water inlet: 25°C</li>
+          <li>Solar fraction target: 80%</li>
+          <li>Hostel occupancy: 200 students</li>
+        </ul>
+        <h3>Environmental & Social Benefits</h3>
+        <p>By reducing reliance on grid electricity or gas for water heating, the system lowers operational costs for the institution and decreases its carbon footprint. It also raises student awareness of renewable thermal applications in campus infrastructure.</p>
+        <p><em>Originality Statement: This diagram and explanation were created independently by Jashanveer Mandhan for academic submission in course 21EEO307T (Clean and Green Energy). No copyrighted material was used.</em></p>
+        <button class="print-btn" onclick="window.print()">📄 Print This Page</button>
+      </section>
+
+      <!-- Activity 3 -->
+      <section id="activity3" class="activity-section">
+        <h2>Activity 3 — Microgrid (Solar PV + Wind + Biomass)</h2>
+        <p><strong>Word count: 184</strong></p>
+        <img src="assets/activity3-microgrid.png" alt="Hybrid Microgrid System Diagram" class="diagram">
+        <p>This hybrid microgrid integrates solar PV (20 kW), a small wind turbine (10 kW), and a biomass-fueled generator (15 kW) to power a rural cluster including a health clinic, school, and 30 households. Renewable sources feed into a centralized 50 kWh Li-ion battery bank via inverters, managed by an Energy Management System (EMS). The EMS prioritizes solar and wind power, uses battery storage for evening demand, and activates the biomass unit only when storage is low—ensuring reliable, clean power even in islanded mode. The system can optionally connect to the main grid but operates independently during outages. Biomass uses locally available agricultural waste, enhancing fuel security.</p>
+        <h3>Component List</h3>
+        <ul>
+          <li>Solar PV Array: 20 kW (roof/ground-mounted)</li>
+          <li>Wind Turbine: 10 kW (horizontal axis, 12 m hub height)</li>
+          <li>Biomass Generator: 15 kW (gasifier-based)</li>
+          <li>Battery Bank: 50 kWh Li-ion (48 V system)</li>
+          <li>Inverters: 30 kW total (grid-forming)</li>
+        </ul>
+        <h3>Design Assumptions</h3>
+        <ul>
+          <li>Daily energy demand: 180 kWh</li>
+          <li>Solar resource: 4.5 kWh/m²/day</li>
+          <li>Wind speed: 5.5 m/s average</li>
+          <li>Biomass availability: 500 kg/day of crop residue</li>
+        </ul>
+        <h3>Environmental & Social Benefits</h3>
+        <p>The microgrid provides uninterrupted, low-carbon power to essential services, improving healthcare and education in off-grid areas. It creates local employment through biomass collection and system maintenance while reducing open burning of agricultural waste.</p>
+        <p><em>Originality Statement: This diagram and explanation were created independently by Jashanveer Mandhan for academic submission in course 21EEO307T (Clean and Green Energy). No copyrighted material was used.</em></p>
+        <button class="print-btn" onclick="window.print()">📄 Print This Page</button>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>Submitted by: <strong>Jashanveer Mandhan</strong> | Reg No.: RA2311003010204 | CTECH Department</p>
+    <p>Course: Clean and Green Energy (21EEO307T)</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 20,
+            behavior: 'smooth'
+          });
+          history.pushState(null, '', this.getAttribute('href'));
+        }
+      });
+    });
+  </script>
+</body>
+</html>
